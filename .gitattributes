@@ -1,0 +1,8 @@
+# Normalise line endings so the repo works the same on Windows, Mac and Linux
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+Makefile text eol=lf
+*.png binary
+*.pdf binary
+*.pptx binary
