@@ -1,0 +1,16 @@
+# Promotion gate: a challenger replaces the champion only if ALL of these hold,
+# measured on the same fixed holdout (the official test set of the subset).
+gate:
+  rmse_must_not_exceed_champion: true
+  nasa_score_max_worse_pct: 5          # challenger NASA score <= champion * 1.05
+  coverage_min: 0.70                   # P10-P90 interval coverage window
+  coverage_max: 0.95
+  agent_missed_failure_must_not_increase: true
+
+drift:
+  psi_alert: 0.2                       # PSI above this = drifted feature
+  min_drifted_features: 3              # retrain when this many drift
+
+demo:
+  subset: FD001
+  initial_engines: 70                  # champion v1 is trained on engines 1..70

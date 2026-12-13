@@ -1,0 +1,18 @@
+# One block per C-MAPSS subset. The same pipeline code runs for all four;
+# only these settings change.
+FD001:
+  n_regimes: 1        # one operating condition (sea level)
+  fault_modes: 1      # HPC degradation
+  description: "1 condition, 1 fault mode (HPC)"
+FD002:
+  n_regimes: 6        # six operating conditions -> regime normalisation
+  fault_modes: 1
+  description: "6 conditions, 1 fault mode (HPC)"
+FD003:
+  n_regimes: 1
+  fault_modes: 2      # HPC + fan -> fault-mode hint matters
+  description: "1 condition, 2 fault modes (HPC, fan)"
+FD004:
+  n_regimes: 6
+  fault_modes: 2
+  description: "6 conditions, 2 fault modes (HPC, fan)"

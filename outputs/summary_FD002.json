@@ -1,0 +1,166 @@
+{
+  "subset": "FD002",
+  "description": "6 conditions, 1 fault mode (HPC)",
+  "champion_version": 1,
+  "train_engines": 260,
+  "test_engines": 259,
+  "metrics": {
+    "cv_rmse": 11.1367,
+    "cv_mae": 7.3255,
+    "cv_nasa_score": 6082.9066,
+    "cv_rmse_uncapped_truth": 39.1209,
+    "cv_p10_p90_coverage": 0.8323,
+    "cv_mean_interval_width": 29.1649,
+    "cv_n_units": 2600.0,
+    "val_anomaly_false_alarm_rate_healthy": 0.0018,
+    "val_anomaly_median_lead_time_cycles": 65.0,
+    "val_anomaly_units_detected_before_failure": 1.0,
+    "val_anomaly_units_detected_30_cycles_ahead": 1.0,
+    "val_anomaly_pca_false_alarm_rate_healthy": 0.0,
+    "val_anomaly_pca_median_lead_time_cycles": 30.0,
+    "val_anomaly_pca_units_detected_before_failure": 0.9231,
+    "val_anomaly_pca_units_detected_30_cycles_ahead": 0.5192,
+    "test_rmse": 11.2068,
+    "test_mae": 7.6046,
+    "test_nasa_score": 616.7394,
+    "test_rmse_uncapped_truth": 23.8301,
+    "test_p10_p90_coverage": 0.8147,
+    "test_mean_interval_width": 26.782,
+    "test_n_units": 259.0,
+    "test_ridge_rmse": 15.2838,
+    "test_random_forest_rmse": 11.6417,
+    "agent_engines": 52.0,
+    "agent_missed_failure_rate": 0.0,
+    "agent_premature_order_rate": 0.0962,
+    "agent_median_rul_left_at_high_order": 51.5,
+    "agent_review_rate": 0.1154,
+    "agent_cost": 5.0
+  },
+  "workorders": [
+    {
+      "severity": "CRITICAL",
+      "status": "OPEN",
+      "n": 58
+    },
+    {
+      "severity": "CRITICAL",
+      "status": "PENDING_REVIEW",
+      "n": 6
+    },
+    {
+      "severity": "HIGH",
+      "status": "OPEN",
+      "n": 24
+    },
+    {
+      "severity": "HIGH",
+      "status": "PENDING_REVIEW",
+      "n": 2
+    },
+    {
+      "severity": "MEDIUM",
+      "status": "CLOSED",
+      "n": 26
+    },
+    {
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "n": 36
+    },
+    {
+      "severity": "MEDIUM",
+      "status": "PENDING_REVIEW",
+      "n": 2
+    }
+  ],
+  "n_workorders": 154,
+  "drift": {
+    "n_features": 15,
+    "n_drifted": 7,
+    "retrain_triggered": true
+  },
+  "train_info": {
+    "subset": "FD002",
+    "train_units": 208,
+    "cal_units": 52,
+    "rows": 53759,
+    "n_features": 148,
+    "sensors_kept": [
+      "s2",
+      "s3",
+      "s4",
+      "s7",
+      "s8",
+      "s9",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s17",
+      "s20",
+      "s21"
+    ],
+    "sensors_dropped": {
+      "s1": "flat",
+      "s5": "flat",
+      "s6": "flat",
+      "s10": "flat",
+      "s16": "flat",
+      "s18": "flat",
+      "s19": "flat"
+    },
+    "validation": {
+      "rows_in": 53759,
+      "rows_ok": 53759,
+      "rows_quarantined": 0,
+      "reasons": {}
+    },
+    "cleaning": {
+      "values_filled": 0,
+      "spikes_clamped": 14487,
+      "rows_dq_flagged": 0,
+      "sensors_kept": 14,
+      "sensors_dropped": {
+        "s1": "flat",
+        "s5": "flat",
+        "s6": "flat",
+        "s10": "flat",
+        "s16": "flat",
+        "s18": "flat",
+        "s19": "flat"
+      }
+    },
+    "anomaly_threshold": 0.5098212529114576,
+    "interval_bands": {
+      "lo": {
+        "0": -4.01,
+        "1": -6.25,
+        "2": -11.72,
+        "3": -20.04,
+        "4": -19.6
+      },
+      "hi": {
+        "0": 4.05,
+        "1": 7.64,
+        "2": 10.75,
+        "3": 19.55,
+        "4": 14.82
+      }
+    },
+    "train_seconds": 39.1
+  },
+  "seconds": 72.2,
+  "feature_importance": {
+    "s11_delta": 0.3621,
+    "health_index": 0.2875,
+    "s15_delta": 0.1125,
+    "s4_delta": 0.0872,
+    "s4_ewm": 0.027,
+    "cycle_feat": 0.0201,
+    "s4_mean10": 0.0115,
+    "s11_mean5": 0.0095,
+    "s14_delta": 0.0058,
+    "s4_mean5": 0.0044
+  }
+}

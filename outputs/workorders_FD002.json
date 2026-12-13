@@ -1,0 +1,6242 @@
+[
+  {
+    "wo_id": "WO-FD002-unit-156-0023",
+    "asset_id": "FD002-unit-156",
+    "subset": "FD002",
+    "unit": 156,
+    "created_cycle": 23,
+    "updated_cycle": 29,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 101.4,
+    "rul_p50": 121.0,
+    "rul_p90": 135.8,
+    "anomaly_score": 0.926,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, BPR, T30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 105,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 23,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 29,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-091-0023",
+    "asset_id": "FD002-unit-091",
+    "subset": "FD002",
+    "unit": 91,
+    "created_cycle": 23,
+    "updated_cycle": 32,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 101.7,
+    "rul_p50": 121.3,
+    "rul_p90": 136.1,
+    "anomaly_score": 0.93,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "P30, T50, W32",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 103,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 23,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 32,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-173-0073",
+    "asset_id": "FD002-unit-173",
+    "subset": "FD002",
+    "unit": 173,
+    "created_cycle": 73,
+    "updated_cycle": 78,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 63.9,
+    "rul_p50": 83.9,
+    "rul_p90": 103.5,
+    "anomaly_score": 0.966,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W31, BPR, htBleed",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 106,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 73,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 78,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-182-0072",
+    "asset_id": "FD002-unit-182",
+    "subset": "FD002",
+    "unit": 182,
+    "created_cycle": 72,
+    "updated_cycle": 83,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 68.7,
+    "rul_p50": 88.7,
+    "rul_p90": 108.3,
+    "anomaly_score": 0.977,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, T30, P30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 134,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 72,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 83,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-112-0081",
+    "asset_id": "FD002-unit-112",
+    "subset": "FD002",
+    "unit": 112,
+    "created_cycle": 81,
+    "updated_cycle": 86,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 63.9,
+    "rul_p50": 84.0,
+    "rul_p90": 103.5,
+    "anomaly_score": 0.809,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W31, T50, T30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 115,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 81,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 86,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-159-0086",
+    "asset_id": "FD002-unit-159",
+    "subset": "FD002",
+    "unit": 159,
+    "created_cycle": 86,
+    "updated_cycle": 93,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 92.4,
+    "rul_p50": 112.0,
+    "rul_p90": 126.8,
+    "anomaly_score": 0.977,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, htBleed, NRf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 151,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 86,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 93,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-253-0090",
+    "asset_id": "FD002-unit-253",
+    "subset": "FD002",
+    "unit": 253,
+    "created_cycle": 90,
+    "updated_cycle": 95,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 59.7,
+    "rul_p50": 79.8,
+    "rul_p90": 99.3,
+    "anomaly_score": 0.806,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, BPR, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 124,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 90,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 95,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-153-0099",
+    "asset_id": "FD002-unit-153",
+    "subset": "FD002",
+    "unit": 153,
+    "created_cycle": 99,
+    "updated_cycle": 104,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 61.3,
+    "rul_p50": 81.4,
+    "rul_p90": 100.9,
+    "anomaly_score": 0.831,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W31, htBleed, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 133,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 99,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 104,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-142-0094",
+    "asset_id": "FD002-unit-142",
+    "subset": "FD002",
+    "unit": 142,
+    "created_cycle": 94,
+    "updated_cycle": 106,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 89.6,
+    "rul_p50": 109.2,
+    "rul_p90": 124.1,
+    "anomaly_score": 0.931,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, phi, htBleed",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 160,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 94,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 106,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-011-0100",
+    "asset_id": "FD002-unit-011",
+    "subset": "FD002",
+    "unit": 11,
+    "created_cycle": 100,
+    "updated_cycle": 113,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 56.1,
+    "rul_p50": 76.2,
+    "rul_p90": 95.7,
+    "anomaly_score": 0.819,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, P30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 134,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 100,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 113,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-033-0108",
+    "asset_id": "FD002-unit-033",
+    "subset": "FD002",
+    "unit": 33,
+    "created_cycle": 108,
+    "updated_cycle": 115,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 62.6,
+    "rul_p50": 82.6,
+    "rul_p90": 102.2,
+    "anomaly_score": 0.924,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, P30, W31",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 142,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 108,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 115,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-210-0112",
+    "asset_id": "FD002-unit-210",
+    "subset": "FD002",
+    "unit": 210,
+    "created_cycle": 112,
+    "updated_cycle": 121,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 68.9,
+    "rul_p50": 89.0,
+    "rul_p90": 108.5,
+    "anomaly_score": 0.992,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, T50",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 139,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 112,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 121,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-015-0111",
+    "asset_id": "FD002-unit-015",
+    "subset": "FD002",
+    "unit": 15,
+    "created_cycle": 111,
+    "updated_cycle": 125,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 55.8,
+    "rul_p50": 75.9,
+    "rul_p90": 95.4,
+    "anomaly_score": 0.834,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, htBleed, T50",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 144,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 111,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 125,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-134-0119",
+    "asset_id": "FD002-unit-134",
+    "subset": "FD002",
+    "unit": 134,
+    "created_cycle": 119,
+    "updated_cycle": 127,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 62.5,
+    "rul_p50": 82.6,
+    "rul_p90": 102.1,
+    "anomaly_score": 0.977,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, Nc, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 151,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 119,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 127,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-138-0111",
+    "asset_id": "FD002-unit-138",
+    "subset": "FD002",
+    "unit": 138,
+    "created_cycle": 111,
+    "updated_cycle": 128,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 58.6,
+    "rul_p50": 78.7,
+    "rul_p90": 98.2,
+    "anomaly_score": 0.885,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W31, phi, T24",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 142,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 111,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 128,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-144-0111",
+    "asset_id": "FD002-unit-144",
+    "subset": "FD002",
+    "unit": 144,
+    "created_cycle": 111,
+    "updated_cycle": 129,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 59.0,
+    "rul_p50": 79.0,
+    "rul_p90": 98.6,
+    "anomaly_score": 0.844,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "phi, BPR, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 145,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 111,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 129,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-104-0119",
+    "asset_id": "FD002-unit-104",
+    "subset": "FD002",
+    "unit": 104,
+    "created_cycle": 119,
+    "updated_cycle": 130,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 66.1,
+    "rul_p50": 86.2,
+    "rul_p90": 105.7,
+    "anomaly_score": 0.873,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, W31, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 148,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 119,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 130,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-046-0116",
+    "asset_id": "FD002-unit-046",
+    "subset": "FD002",
+    "unit": 46,
+    "created_cycle": 116,
+    "updated_cycle": 131,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 98.8,
+    "rul_p50": 118.4,
+    "rul_p90": 133.2,
+    "anomaly_score": 0.946,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nf, NRf, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 181,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 116,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 131,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-114-0113",
+    "asset_id": "FD002-unit-114",
+    "subset": "FD002",
+    "unit": 114,
+    "created_cycle": 113,
+    "updated_cycle": 148,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 56.4,
+    "rul_p50": 76.5,
+    "rul_p90": 96.0,
+    "anomaly_score": 1.013,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, W31, T24",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 142,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 113,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 148,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-091-0145",
+    "asset_id": "FD002-unit-091",
+    "subset": "FD002",
+    "unit": 91,
+    "created_cycle": 145,
+    "updated_cycle": 159,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 81.1,
+    "rul_p50": 100.7,
+    "rul_p90": 115.5,
+    "anomaly_score": 0.922,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, P30, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 205,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 145,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 159,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-129-0163",
+    "asset_id": "FD002-unit-129",
+    "subset": "FD002",
+    "unit": 129,
+    "created_cycle": 163,
+    "updated_cycle": 172,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 91.6,
+    "rul_p50": 111.2,
+    "rul_p90": 126.0,
+    "anomaly_score": 0.886,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, phi, T30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 233,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 163,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 172,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-068-0161",
+    "asset_id": "FD002-unit-068",
+    "subset": "FD002",
+    "unit": 68,
+    "created_cycle": 161,
+    "updated_cycle": 174,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 80.4,
+    "rul_p50": 100.0,
+    "rul_p90": 114.8,
+    "anomaly_score": 0.99,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, Nc, NRf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 207,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 161,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 174,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-001-0163",
+    "asset_id": "FD002-unit-001",
+    "subset": "FD002",
+    "unit": 1,
+    "created_cycle": 163,
+    "updated_cycle": 178,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 78.3,
+    "rul_p50": 97.9,
+    "rul_p90": 112.7,
+    "anomaly_score": 0.979,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, NRc, Nf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 206,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 163,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 178,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-212-0174",
+    "asset_id": "FD002-unit-212",
+    "subset": "FD002",
+    "unit": 212,
+    "created_cycle": 174,
+    "updated_cycle": 179,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 56.7,
+    "rul_p50": 76.8,
+    "rul_p90": 96.3,
+    "anomaly_score": 0.922,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 208,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 174,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 179,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-236-0179",
+    "asset_id": "FD002-unit-236",
+    "subset": "FD002",
+    "unit": 236,
+    "created_cycle": 179,
+    "updated_cycle": 186,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 91.4,
+    "rul_p50": 111.0,
+    "rul_p90": 125.9,
+    "anomaly_score": 0.977,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, NRf, T50",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 242,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 179,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 186,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-001-0184",
+    "asset_id": "FD002-unit-001",
+    "subset": "FD002",
+    "unit": 1,
+    "created_cycle": 184,
+    "updated_cycle": 258,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 15.0,
+    "rul_p50": 19.0,
+    "rul_p90": 23.0,
+    "anomaly_score": 1.401,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, Nf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 255,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 184,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 216,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 250,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-005-0080",
+    "asset_id": "FD002-unit-005",
+    "subset": "FD002",
+    "unit": 5,
+    "created_cycle": 80,
+    "updated_cycle": 148,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 8.8,
+    "rul_p50": 12.8,
+    "rul_p90": 16.9,
+    "anomaly_score": 1.407,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, Nc, Nf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 135,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 80,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 105,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 130,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-007-0126",
+    "asset_id": "FD002-unit-007",
+    "subset": "FD002",
+    "unit": 7,
+    "created_cycle": 126,
+    "updated_cycle": 184,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 1.6,
+    "rul_p50": 5.6,
+    "rul_p90": 9.7,
+    "anomaly_score": 1.379,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 170,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 126,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 141,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 165,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-008-0163",
+    "asset_id": "FD002-unit-008",
+    "subset": "FD002",
+    "unit": 8,
+    "created_cycle": 163,
+    "updated_cycle": 173,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 61.5,
+    "rul_p50": 81.5,
+    "rul_p90": 101.1,
+    "anomaly_score": 1.125,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W31, phi, P30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 221,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 163,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-009-0105",
+    "asset_id": "FD002-unit-009",
+    "subset": "FD002",
+    "unit": 9,
+    "created_cycle": 105,
+    "updated_cycle": 161,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 6.2,
+    "rul_p50": 10.3,
+    "rul_p90": 14.3,
+    "anomaly_score": 1.448,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, Nc, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 143,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 105,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 118,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 138,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-011-0114",
+    "asset_id": "FD002-unit-011",
+    "subset": "FD002",
+    "unit": 11,
+    "created_cycle": 114,
+    "updated_cycle": 162,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 4.5,
+    "rul_p50": 8.5,
+    "rul_p90": 12.5,
+    "anomaly_score": 1.402,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 147,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 114,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 119,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 142,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-013-0120",
+    "asset_id": "FD002-unit-013",
+    "subset": "FD002",
+    "unit": 13,
+    "created_cycle": 120,
+    "updated_cycle": 164,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 21.7,
+    "rul_p50": 27.9,
+    "rul_p90": 35.5,
+    "anomaly_score": 1.286,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 167,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 120,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 147,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 162,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-014-0105",
+    "asset_id": "FD002-unit-014",
+    "subset": "FD002",
+    "unit": 14,
+    "created_cycle": 105,
+    "updated_cycle": 160,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 7.8,
+    "rul_p50": 11.8,
+    "rul_p90": 15.8,
+    "anomaly_score": 1.306,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, BPR, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 141,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 105,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 113,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 119,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      },
+      {
+        "cycle": 127,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 136,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-015-0126",
+    "asset_id": "FD002-unit-015",
+    "subset": "FD002",
+    "unit": 15,
+    "created_cycle": 126,
+    "updated_cycle": 165,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 31.5,
+    "rul_p50": 37.8,
+    "rul_p90": 45.4,
+    "anomaly_score": 1.24,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, phi, T24",
+    "action": "Schedule repair",
+    "due_by_cycle": 170,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 126,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 143,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-017-0251",
+    "asset_id": "FD002-unit-017",
+    "subset": "FD002",
+    "unit": 17,
+    "created_cycle": 251,
+    "updated_cycle": 264,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 56.4,
+    "rul_p50": 76.5,
+    "rul_p90": 96.0,
+    "anomaly_score": 1.084,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 301,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 251,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-019-0109",
+    "asset_id": "FD002-unit-019",
+    "subset": "FD002",
+    "unit": 19,
+    "created_cycle": 109,
+    "updated_cycle": 172,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 15.7,
+    "rul_p50": 21.9,
+    "rul_p90": 29.6,
+    "anomaly_score": 1.364,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 168,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 109,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 140,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 163,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-020-0098",
+    "asset_id": "FD002-unit-020",
+    "subset": "FD002",
+    "unit": 20,
+    "created_cycle": 98,
+    "updated_cycle": 101,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 45.1,
+    "rul_p50": 65.2,
+    "rul_p90": 84.7,
+    "anomaly_score": 0.884,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, T24, BPR",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 132,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 98,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-022-0102",
+    "asset_id": "FD002-unit-022",
+    "subset": "FD002",
+    "unit": 22,
+    "created_cycle": 102,
+    "updated_cycle": 159,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 5.6,
+    "rul_p50": 9.6,
+    "rul_p90": 13.6,
+    "anomaly_score": 1.397,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, Nf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 145,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 102,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 113,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 140,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-024-0195",
+    "asset_id": "FD002-unit-024",
+    "subset": "FD002",
+    "unit": 24,
+    "created_cycle": 195,
+    "updated_cycle": 210,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 60.0,
+    "rul_p50": 80.0,
+    "rul_p90": 99.6,
+    "anomaly_score": 1.133,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, Nf, NRc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 249,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 195,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-025-0147",
+    "asset_id": "FD002-unit-025",
+    "subset": "FD002",
+    "unit": 25,
+    "created_cycle": 147,
+    "updated_cycle": 147,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 57.9,
+    "rul_p50": 77.9,
+    "rul_p90": 97.5,
+    "anomaly_score": 1.026,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, htBleed",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 184,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 147,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-030-0177",
+    "asset_id": "FD002-unit-030",
+    "subset": "FD002",
+    "unit": 30,
+    "created_cycle": 177,
+    "updated_cycle": 184,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 57.4,
+    "rul_p50": 77.4,
+    "rul_p90": 97.0,
+    "anomaly_score": 1.12,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, Ps30, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 233,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 177,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-032-0099",
+    "asset_id": "FD002-unit-032",
+    "subset": "FD002",
+    "unit": 32,
+    "created_cycle": 99,
+    "updated_cycle": 170,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 9.1,
+    "rul_p50": 13.1,
+    "rul_p90": 17.1,
+    "anomaly_score": 1.441,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 159,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 99,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 128,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 154,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-033-0125",
+    "asset_id": "FD002-unit-033",
+    "subset": "FD002",
+    "unit": 33,
+    "created_cycle": 125,
+    "updated_cycle": 135,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 45.1,
+    "rul_p50": 65.1,
+    "rul_p90": 84.7,
+    "anomaly_score": 1.017,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, T24, BPR",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 155,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 125,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-035-0074",
+    "asset_id": "FD002-unit-035",
+    "subset": "FD002",
+    "unit": 35,
+    "created_cycle": 74,
+    "updated_cycle": 77,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 40.0,
+    "rul_p50": 60.0,
+    "rul_p90": 79.6,
+    "anomaly_score": 0.965,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, T24",
+    "action": "Schedule repair",
+    "due_by_cycle": 106,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 74,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 77,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-038-0107",
+    "asset_id": "FD002-unit-038",
+    "subset": "FD002",
+    "unit": 38,
+    "created_cycle": 107,
+    "updated_cycle": 127,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 43.9,
+    "rul_p50": 55.6,
+    "rul_p90": 66.4,
+    "anomaly_score": 1.013,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, W31, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 139,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 107,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-039-0107",
+    "asset_id": "FD002-unit-039",
+    "subset": "FD002",
+    "unit": 39,
+    "created_cycle": 107,
+    "updated_cycle": 145,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 39.9,
+    "rul_p50": 51.6,
+    "rul_p90": 62.4,
+    "anomaly_score": 1.145,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, T30",
+    "action": "Schedule repair",
+    "due_by_cycle": 174,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 107,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 145,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-040-0139",
+    "asset_id": "FD002-unit-040",
+    "subset": "FD002",
+    "unit": 40,
+    "created_cycle": 139,
+    "updated_cycle": 182,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 23.5,
+    "rul_p50": 29.7,
+    "rul_p90": 37.4,
+    "anomaly_score": 1.228,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, phi",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 187,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 139,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 159,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 182,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-041-0173",
+    "asset_id": "FD002-unit-041",
+    "subset": "FD002",
+    "unit": 41,
+    "created_cycle": 173,
+    "updated_cycle": 210,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 30.5,
+    "rul_p50": 36.8,
+    "rul_p90": 44.4,
+    "anomaly_score": 1.23,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, htBleed, P30",
+    "action": "Schedule repair",
+    "due_by_cycle": 216,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 173,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 190,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-042-0099",
+    "asset_id": "FD002-unit-042",
+    "subset": "FD002",
+    "unit": 42,
+    "created_cycle": 99,
+    "updated_cycle": 137,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 20.0,
+    "rul_p50": 26.2,
+    "rul_p90": 33.8,
+    "anomaly_score": 1.201,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 138,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 99,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 117,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 133,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-043-0126",
+    "asset_id": "FD002-unit-043",
+    "subset": "FD002",
+    "unit": 43,
+    "created_cycle": 126,
+    "updated_cycle": 184,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 15.6,
+    "rul_p50": 19.7,
+    "rul_p90": 23.7,
+    "anomaly_score": 1.428,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Nc, T24",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 180,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 126,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 147,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 175,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-044-0104",
+    "asset_id": "FD002-unit-044",
+    "subset": "FD002",
+    "unit": 44,
+    "created_cycle": 104,
+    "updated_cycle": 164,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 1.3,
+    "rul_p50": 5.3,
+    "rul_p90": 9.4,
+    "anomaly_score": 1.45,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nf, NRf, Nc",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 148,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 104,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 123,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 143,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-045-0125",
+    "asset_id": "FD002-unit-045",
+    "subset": "FD002",
+    "unit": 45,
+    "created_cycle": 125,
+    "updated_cycle": 195,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 12.0,
+    "rul_p50": 16.0,
+    "rul_p90": 20.1,
+    "anomaly_score": 1.426,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, Nf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 188,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 125,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 157,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 183,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-048-0090",
+    "asset_id": "FD002-unit-048",
+    "subset": "FD002",
+    "unit": 48,
+    "created_cycle": 90,
+    "updated_cycle": 132,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 13.2,
+    "rul_p50": 17.2,
+    "rul_p90": 21.2,
+    "anomaly_score": 1.286,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 119,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 90,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 96,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 114,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-050-0109",
+    "asset_id": "FD002-unit-050",
+    "subset": "FD002",
+    "unit": 50,
+    "created_cycle": 109,
+    "updated_cycle": 164,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 3.4,
+    "rul_p50": 7.4,
+    "rul_p90": 11.5,
+    "anomaly_score": 1.459,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, Nc, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 149,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 109,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 121,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 144,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-052-0117",
+    "asset_id": "FD002-unit-052",
+    "subset": "FD002",
+    "unit": 52,
+    "created_cycle": 117,
+    "updated_cycle": 165,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 34.4,
+    "rul_p50": 46.2,
+    "rul_p90": 56.9,
+    "anomaly_score": 1.257,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, T24, T50",
+    "action": "Schedule repair",
+    "due_by_cycle": 186,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 117,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 159,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-053-0129",
+    "asset_id": "FD002-unit-053",
+    "subset": "FD002",
+    "unit": 53,
+    "created_cycle": 129,
+    "updated_cycle": 149,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 45.1,
+    "rul_p50": 56.8,
+    "rul_p90": 67.5,
+    "anomaly_score": 1.157,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, Nf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 171,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 129,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 137,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 146,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-058-0167",
+    "asset_id": "FD002-unit-058",
+    "subset": "FD002",
+    "unit": 58,
+    "created_cycle": 167,
+    "updated_cycle": 247,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 21.3,
+    "rul_p50": 27.6,
+    "rul_p90": 35.2,
+    "anomaly_score": 1.402,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, Nc, T24",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 250,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 167,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 211,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 245,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-062-0159",
+    "asset_id": "FD002-unit-062",
+    "subset": "FD002",
+    "unit": 62,
+    "created_cycle": 159,
+    "updated_cycle": 205,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 27.3,
+    "rul_p50": 33.5,
+    "rul_p90": 41.2,
+    "anomaly_score": 1.384,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, htBleed",
+    "action": "Schedule repair",
+    "due_by_cycle": 212,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 159,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 185,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-063-0131",
+    "asset_id": "FD002-unit-063",
+    "subset": "FD002",
+    "unit": 63,
+    "created_cycle": 131,
+    "updated_cycle": 174,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 31.2,
+    "rul_p50": 37.5,
+    "rul_p90": 45.1,
+    "anomaly_score": 1.197,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "P30, T50, htBleed",
+    "action": "Schedule repair",
+    "due_by_cycle": 182,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 131,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 153,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-064-0164",
+    "asset_id": "FD002-unit-064",
+    "subset": "FD002",
+    "unit": 64,
+    "created_cycle": 164,
+    "updated_cycle": 233,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 11.7,
+    "rul_p50": 15.7,
+    "rul_p90": 19.8,
+    "anomaly_score": 1.404,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, htBleed, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 221,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 164,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 195,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 216,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-065-0237",
+    "asset_id": "FD002-unit-065",
+    "subset": "FD002",
+    "unit": 65,
+    "created_cycle": 237,
+    "updated_cycle": 367,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 5.0,
+    "rul_p50": 9.0,
+    "rul_p90": 13.1,
+    "anomaly_score": 1.427,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, T50, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 350,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 237,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 319,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 345,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-067-0140",
+    "asset_id": "FD002-unit-067",
+    "subset": "FD002",
+    "unit": 67,
+    "created_cycle": 140,
+    "updated_cycle": 146,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 53.3,
+    "rul_p50": 73.3,
+    "rul_p90": 92.8,
+    "anomaly_score": 1.042,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, T24, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 169,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 140,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-068-0177",
+    "asset_id": "FD002-unit-068",
+    "subset": "FD002",
+    "unit": 68,
+    "created_cycle": 177,
+    "updated_cycle": 218,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 43.9,
+    "rul_p50": 55.6,
+    "rul_p90": 66.4,
+    "anomaly_score": 1.295,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, Nc, NRc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 229,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 177,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-070-0200",
+    "asset_id": "FD002-unit-070",
+    "subset": "FD002",
+    "unit": 70,
+    "created_cycle": 200,
+    "updated_cycle": 264,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 12.9,
+    "rul_p50": 17.0,
+    "rul_p90": 21.0,
+    "anomaly_score": 1.437,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, T30, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 261,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 200,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 227,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 256,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-073-0141",
+    "asset_id": "FD002-unit-073",
+    "subset": "FD002",
+    "unit": 73,
+    "created_cycle": 141,
+    "updated_cycle": 151,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 44.6,
+    "rul_p50": 64.7,
+    "rul_p90": 84.2,
+    "anomaly_score": 0.927,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T24, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 175,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 141,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-075-0178",
+    "asset_id": "FD002-unit-075",
+    "subset": "FD002",
+    "unit": 75,
+    "created_cycle": 178,
+    "updated_cycle": 192,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 76.6,
+    "rul_p50": 96.2,
+    "rul_p90": 111.1,
+    "anomaly_score": 1.117,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRf, Nf, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 240,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 178,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-076-0160",
+    "asset_id": "FD002-unit-076",
+    "subset": "FD002",
+    "unit": 76,
+    "created_cycle": 160,
+    "updated_cycle": 222,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 31.9,
+    "rul_p50": 38.1,
+    "rul_p90": 45.8,
+    "anomaly_score": 1.408,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, Ps30, htBleed",
+    "action": "Schedule repair",
+    "due_by_cycle": 235,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 160,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 207,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-078-0103",
+    "asset_id": "FD002-unit-078",
+    "subset": "FD002",
+    "unit": 78,
+    "created_cycle": 103,
+    "updated_cycle": 128,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 40.1,
+    "rul_p50": 51.8,
+    "rul_p90": 62.6,
+    "anomaly_score": 1.164,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, Nf, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 135,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 103,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-080-0198",
+    "asset_id": "FD002-unit-080",
+    "subset": "FD002",
+    "unit": 80,
+    "created_cycle": 198,
+    "updated_cycle": 278,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 10.7,
+    "rul_p50": 14.7,
+    "rul_p90": 18.8,
+    "anomaly_score": 1.457,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, Ps30, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 269,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 198,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 231,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 239,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      },
+      {
+        "cycle": 241,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 264,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-084-0144",
+    "asset_id": "FD002-unit-084",
+    "subset": "FD002",
+    "unit": 84,
+    "created_cycle": 144,
+    "updated_cycle": 204,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 13.6,
+    "rul_p50": 17.7,
+    "rul_p90": 21.7,
+    "anomaly_score": 1.304,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 190,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 144,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 168,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 177,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      },
+      {
+        "cycle": 179,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 185,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-085-0151",
+    "asset_id": "FD002-unit-085",
+    "subset": "FD002",
+    "unit": 85,
+    "created_cycle": 151,
+    "updated_cycle": 181,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 38.5,
+    "rul_p50": 50.2,
+    "rul_p90": 61.0,
+    "anomaly_score": 1.304,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, T50, Nc",
+    "action": "Schedule repair",
+    "due_by_cycle": 201,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 151,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 172,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-087-0108",
+    "asset_id": "FD002-unit-087",
+    "subset": "FD002",
+    "unit": 87,
+    "created_cycle": 108,
+    "updated_cycle": 131,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 14.1,
+    "rul_p50": 20.4,
+    "rul_p90": 28.0,
+    "anomaly_score": 1.274,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T24",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 130,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 108,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 118,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 125,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-088-0152",
+    "asset_id": "FD002-unit-088",
+    "subset": "FD002",
+    "unit": 88,
+    "created_cycle": 152,
+    "updated_cycle": 166,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "CLOSED",
+    "rul_p10": 74.2,
+    "rul_p50": 93.8,
+    "rul_p90": 108.6,
+    "anomaly_score": 0.953,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, Ps30, T50",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 190,
+    "rule_fired": "AUTO-CLOSE (recovered for N cycles)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 152,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 166,
+        "event": "auto_closed",
+        "from": "MEDIUM"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-090-0104",
+    "asset_id": "FD002-unit-090",
+    "subset": "FD002",
+    "unit": 90,
+    "created_cycle": 104,
+    "updated_cycle": 163,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 2.8,
+    "rul_p50": 6.8,
+    "rul_p90": 10.8,
+    "anomaly_score": 1.454,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, T50, NRc",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 141,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 104,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 118,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 136,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-091-0167",
+    "asset_id": "FD002-unit-091",
+    "subset": "FD002",
+    "unit": 91,
+    "created_cycle": 167,
+    "updated_cycle": 278,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 9.5,
+    "rul_p50": 13.5,
+    "rul_p90": 17.5,
+    "anomaly_score": 1.357,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, htBleed, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 269,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 167,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 239,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 264,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-096-0091",
+    "asset_id": "FD002-unit-096",
+    "subset": "FD002",
+    "unit": 96,
+    "created_cycle": 91,
+    "updated_cycle": 140,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 35.0,
+    "rul_p50": 46.7,
+    "rul_p90": 57.5,
+    "anomaly_score": 1.103,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, Ps30",
+    "action": "Schedule repair",
+    "due_by_cycle": 154,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 91,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 126,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-097-0148",
+    "asset_id": "FD002-unit-097",
+    "subset": "FD002",
+    "unit": 97,
+    "created_cycle": 148,
+    "updated_cycle": 213,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 16.5,
+    "rul_p50": 22.7,
+    "rul_p90": 30.4,
+    "anomaly_score": 1.29,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, Ps30, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 207,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 148,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 181,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 202,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-099-0115",
+    "asset_id": "FD002-unit-099",
+    "subset": "FD002",
+    "unit": 99,
+    "created_cycle": 115,
+    "updated_cycle": 163,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 5.1,
+    "rul_p50": 9.1,
+    "rul_p90": 13.1,
+    "anomaly_score": 1.367,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 148,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 115,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 125,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 143,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-100-0105",
+    "asset_id": "FD002-unit-100",
+    "subset": "FD002",
+    "unit": 100,
+    "created_cycle": 105,
+    "updated_cycle": 149,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 14.0,
+    "rul_p50": 18.0,
+    "rul_p90": 22.0,
+    "anomaly_score": 1.407,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 137,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 105,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 118,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 132,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-102-0079",
+    "asset_id": "FD002-unit-102",
+    "subset": "FD002",
+    "unit": 102,
+    "created_cycle": 79,
+    "updated_cycle": 122,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 9.1,
+    "rul_p50": 13.1,
+    "rul_p90": 17.1,
+    "anomaly_score": 1.331,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T30, htBleed",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 114,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 79,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 93,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 109,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-103-0125",
+    "asset_id": "FD002-unit-103",
+    "subset": "FD002",
+    "unit": 103,
+    "created_cycle": 125,
+    "updated_cycle": 186,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 2.9,
+    "rul_p50": 6.9,
+    "rul_p90": 10.9,
+    "anomaly_score": 1.443,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, T50, P30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 168,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 125,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 148,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 163,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-104-0140",
+    "asset_id": "FD002-unit-104",
+    "subset": "FD002",
+    "unit": 104,
+    "created_cycle": 140,
+    "updated_cycle": 141,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 53.5,
+    "rul_p50": 73.5,
+    "rul_p90": 93.1,
+    "anomaly_score": 0.918,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, W32, T30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 174,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 140,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-107-0121",
+    "asset_id": "FD002-unit-107",
+    "subset": "FD002",
+    "unit": 107,
+    "created_cycle": 121,
+    "updated_cycle": 132,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 44.7,
+    "rul_p50": 64.7,
+    "rul_p90": 84.3,
+    "anomaly_score": 0.998,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "P30, BPR, W31",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 158,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 121,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-109-0106",
+    "asset_id": "FD002-unit-109",
+    "subset": "FD002",
+    "unit": 109,
+    "created_cycle": 106,
+    "updated_cycle": 144,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 30.2,
+    "rul_p50": 36.4,
+    "rul_p90": 44.0,
+    "anomaly_score": 1.22,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "phi, Ps30, T50",
+    "action": "Schedule repair",
+    "due_by_cycle": 162,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 106,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 133,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-111-0080",
+    "asset_id": "FD002-unit-111",
+    "subset": "FD002",
+    "unit": 111,
+    "created_cycle": 80,
+    "updated_cycle": 131,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 9.2,
+    "rul_p50": 13.2,
+    "rul_p90": 17.3,
+    "anomaly_score": 1.357,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 123,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 80,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 98,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 118,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-112-0096",
+    "asset_id": "FD002-unit-112",
+    "subset": "FD002",
+    "unit": 112,
+    "created_cycle": 96,
+    "updated_cycle": 108,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 39.7,
+    "rul_p50": 51.4,
+    "rul_p90": 62.1,
+    "anomaly_score": 0.987,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "phi, W31, T50",
+    "action": "Schedule repair",
+    "due_by_cycle": 132,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 96,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 104,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-114-0151",
+    "asset_id": "FD002-unit-114",
+    "subset": "FD002",
+    "unit": 114,
+    "created_cycle": 151,
+    "updated_cycle": 153,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 49.4,
+    "rul_p50": 69.5,
+    "rul_p90": 89.0,
+    "anomaly_score": 0.971,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, W31, T24",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 185,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 151,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-115-0208",
+    "asset_id": "FD002-unit-115",
+    "subset": "FD002",
+    "unit": 115,
+    "created_cycle": 208,
+    "updated_cycle": 210,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 52.8,
+    "rul_p50": 72.9,
+    "rul_p90": 92.4,
+    "anomaly_score": 1.095,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, T50, phi",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 246,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 208,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-116-0119",
+    "asset_id": "FD002-unit-116",
+    "subset": "FD002",
+    "unit": 116,
+    "created_cycle": 119,
+    "updated_cycle": 171,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 1.1,
+    "rul_p50": 5.1,
+    "rul_p90": 9.1,
+    "anomaly_score": 1.355,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T24",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 156,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 119,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 132,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 151,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-120-0118",
+    "asset_id": "FD002-unit-120",
+    "subset": "FD002",
+    "unit": 120,
+    "created_cycle": 118,
+    "updated_cycle": 160,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 13.9,
+    "rul_p50": 17.9,
+    "rul_p90": 21.9,
+    "anomaly_score": 1.364,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, Ps30, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 160,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 118,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 136,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 155,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-124-0092",
+    "asset_id": "FD002-unit-124",
+    "subset": "FD002",
+    "unit": 124,
+    "created_cycle": 92,
+    "updated_cycle": 149,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 5.3,
+    "rul_p50": 9.4,
+    "rul_p90": 13.4,
+    "anomaly_score": 1.461,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Nc, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 135,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 92,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 105,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 130,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-127-0122",
+    "asset_id": "FD002-unit-127",
+    "subset": "FD002",
+    "unit": 127,
+    "created_cycle": 122,
+    "updated_cycle": 126,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 48.6,
+    "rul_p50": 68.7,
+    "rul_p90": 88.2,
+    "anomaly_score": 0.95,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, htBleed, BPR",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 154,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 122,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-129-0194",
+    "asset_id": "FD002-unit-129",
+    "subset": "FD002",
+    "unit": 129,
+    "created_cycle": 194,
+    "updated_cycle": 218,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 56.0,
+    "rul_p50": 76.1,
+    "rul_p90": 95.6,
+    "anomaly_score": 1.159,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, T30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 237,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 194,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-132-0087",
+    "asset_id": "FD002-unit-132",
+    "subset": "FD002",
+    "unit": 132,
+    "created_cycle": 87,
+    "updated_cycle": 122,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 32.5,
+    "rul_p50": 38.7,
+    "rul_p90": 46.4,
+    "anomaly_score": 1.16,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, P30",
+    "action": "Schedule repair",
+    "due_by_cycle": 140,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 87,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 113,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-133-0157",
+    "asset_id": "FD002-unit-133",
+    "subset": "FD002",
+    "unit": 133,
+    "created_cycle": 157,
+    "updated_cycle": 186,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 29.4,
+    "rul_p50": 41.2,
+    "rul_p90": 51.9,
+    "anomaly_score": 1.268,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Schedule repair",
+    "due_by_cycle": 198,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 157,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 171,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-134-0131",
+    "asset_id": "FD002-unit-134",
+    "subset": "FD002",
+    "unit": 134,
+    "created_cycle": 131,
+    "updated_cycle": 186,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 3.3,
+    "rul_p50": 7.3,
+    "rul_p90": 11.4,
+    "anomaly_score": 1.464,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 177,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 131,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 138,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 143,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      },
+      {
+        "cycle": 144,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 172,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-137-0212",
+    "asset_id": "FD002-unit-137",
+    "subset": "FD002",
+    "unit": 137,
+    "created_cycle": 212,
+    "updated_cycle": 226,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 72.6,
+    "rul_p50": 92.2,
+    "rul_p90": 107.0,
+    "anomaly_score": 1.1,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, NRf, Nf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 258,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 212,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-138-0129",
+    "asset_id": "FD002-unit-138",
+    "subset": "FD002",
+    "unit": 138,
+    "created_cycle": 129,
+    "updated_cycle": 200,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 0.0,
+    "rul_p50": 4.0,
+    "rul_p90": 8.0,
+    "anomaly_score": 1.361,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, htBleed, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 174,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 129,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 145,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 169,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-139-0100",
+    "asset_id": "FD002-unit-139",
+    "subset": "FD002",
+    "unit": 139,
+    "created_cycle": 100,
+    "updated_cycle": 116,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 46.2,
+    "rul_p50": 57.9,
+    "rul_p90": 68.7,
+    "anomaly_score": 1.142,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nf, Nc, NRc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 134,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 100,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-140-0254",
+    "asset_id": "FD002-unit-140",
+    "subset": "FD002",
+    "unit": 140,
+    "created_cycle": 254,
+    "updated_cycle": 306,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 44.9,
+    "rul_p50": 56.6,
+    "rul_p90": 67.4,
+    "anomaly_score": 1.325,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, T24, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 320,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "G3 models disagree",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 254,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-142-0133",
+    "asset_id": "FD002-unit-142",
+    "subset": "FD002",
+    "unit": 142,
+    "created_cycle": 133,
+    "updated_cycle": 163,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 38.5,
+    "rul_p50": 50.2,
+    "rul_p90": 60.9,
+    "anomaly_score": 1.172,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, Ps30, htBleed",
+    "action": "Schedule repair",
+    "due_by_cycle": 190,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 133,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 162,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-143-0220",
+    "asset_id": "FD002-unit-143",
+    "subset": "FD002",
+    "unit": 143,
+    "created_cycle": 220,
+    "updated_cycle": 226,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 71.0,
+    "rul_p50": 90.6,
+    "rul_p90": 105.4,
+    "anomaly_score": 1.022,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, htBleed, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 273,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 220,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-144-0130",
+    "asset_id": "FD002-unit-144",
+    "subset": "FD002",
+    "unit": 144,
+    "created_cycle": 130,
+    "updated_cycle": 143,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 30.8,
+    "rul_p50": 37.0,
+    "rul_p90": 44.7,
+    "anomaly_score": 1.1,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T24",
+    "action": "Schedule repair",
+    "due_by_cycle": 167,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 130,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 138,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-146-0099",
+    "asset_id": "FD002-unit-146",
+    "subset": "FD002",
+    "unit": 146,
+    "created_cycle": 99,
+    "updated_cycle": 144,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 5.8,
+    "rul_p50": 9.9,
+    "rul_p90": 13.9,
+    "anomaly_score": 1.38,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 133,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 99,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 117,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 128,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-148-0110",
+    "asset_id": "FD002-unit-148",
+    "subset": "FD002",
+    "unit": 148,
+    "created_cycle": 110,
+    "updated_cycle": 157,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 7.6,
+    "rul_p50": 11.6,
+    "rul_p90": 15.6,
+    "anomaly_score": 1.465,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, htBleed",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 149,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 110,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 121,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 144,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-150-0157",
+    "asset_id": "FD002-unit-150",
+    "subset": "FD002",
+    "unit": 150,
+    "created_cycle": 157,
+    "updated_cycle": 196,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 21.9,
+    "rul_p50": 28.1,
+    "rul_p90": 35.8,
+    "anomaly_score": 1.327,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, Ps30, T30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 200,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 157,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 189,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 195,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-152-0088",
+    "asset_id": "FD002-unit-152",
+    "subset": "FD002",
+    "unit": 152,
+    "created_cycle": 88,
+    "updated_cycle": 90,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 48.1,
+    "rul_p50": 68.2,
+    "rul_p90": 87.7,
+    "anomaly_score": 0.883,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "phi, T30, BPR",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 118,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 88,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-158-0122",
+    "asset_id": "FD002-unit-158",
+    "subset": "FD002",
+    "unit": 158,
+    "created_cycle": 122,
+    "updated_cycle": 171,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 15.2,
+    "rul_p50": 21.5,
+    "rul_p90": 29.1,
+    "anomaly_score": 1.418,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 161,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 122,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 131,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 156,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-159-0102",
+    "asset_id": "FD002-unit-159",
+    "subset": "FD002",
+    "unit": 159,
+    "created_cycle": 102,
+    "updated_cycle": 187,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 4.3,
+    "rul_p50": 8.3,
+    "rul_p90": 12.3,
+    "anomaly_score": 1.334,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, phi",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 175,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 102,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 143,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 170,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-160-0103",
+    "asset_id": "FD002-unit-160",
+    "subset": "FD002",
+    "unit": 160,
+    "created_cycle": 103,
+    "updated_cycle": 124,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 31.0,
+    "rul_p50": 42.7,
+    "rul_p90": 53.5,
+    "anomaly_score": 1.254,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, T30, NRf",
+    "action": "Schedule repair",
+    "due_by_cycle": 140,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 103,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 116,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-161-0111",
+    "asset_id": "FD002-unit-161",
+    "subset": "FD002",
+    "unit": 161,
+    "created_cycle": 111,
+    "updated_cycle": 174,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 13.7,
+    "rul_p50": 17.7,
+    "rul_p90": 21.8,
+    "anomaly_score": 1.432,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRf, NRc",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 164,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 111,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 134,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 159,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-162-0150",
+    "asset_id": "FD002-unit-162",
+    "subset": "FD002",
+    "unit": 162,
+    "created_cycle": 150,
+    "updated_cycle": 185,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 30.1,
+    "rul_p50": 41.8,
+    "rul_p90": 52.6,
+    "anomaly_score": 1.205,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, Ps30, phi",
+    "action": "Schedule repair",
+    "due_by_cycle": 202,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 150,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 174,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-164-0127",
+    "asset_id": "FD002-unit-164",
+    "subset": "FD002",
+    "unit": 164,
+    "created_cycle": 127,
+    "updated_cycle": 199,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 4.8,
+    "rul_p50": 8.8,
+    "rul_p90": 12.9,
+    "anomaly_score": 1.344,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 186,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 127,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 158,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 181,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-171-0175",
+    "asset_id": "FD002-unit-171",
+    "subset": "FD002",
+    "unit": 171,
+    "created_cycle": 175,
+    "updated_cycle": 243,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 23.8,
+    "rul_p50": 30.0,
+    "rul_p90": 37.7,
+    "anomaly_score": 1.422,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRf, NRc",
+    "action": "Schedule repair",
+    "due_by_cycle": 258,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 175,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 219,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 228,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      },
+      {
+        "cycle": 229,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-173-0081",
+    "asset_id": "FD002-unit-173",
+    "subset": "FD002",
+    "unit": 173,
+    "created_cycle": 81,
+    "updated_cycle": 117,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 11.8,
+    "rul_p50": 15.8,
+    "rul_p90": 19.8,
+    "anomaly_score": 1.358,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "P30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 112,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 81,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 86,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 107,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-176-0155",
+    "asset_id": "FD002-unit-176",
+    "subset": "FD002",
+    "unit": 176,
+    "created_cycle": 155,
+    "updated_cycle": 200,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 17.1,
+    "rul_p50": 23.3,
+    "rul_p90": 31.0,
+    "anomaly_score": 1.423,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRf, Nc, htBleed",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 200,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 155,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 173,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 195,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-177-0112",
+    "asset_id": "FD002-unit-177",
+    "subset": "FD002",
+    "unit": 177,
+    "created_cycle": 112,
+    "updated_cycle": 191,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 0.4,
+    "rul_p50": 4.4,
+    "rul_p90": 8.4,
+    "anomaly_score": 1.454,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRc, Nc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 173,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 112,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 144,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 168,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-179-0117",
+    "asset_id": "FD002-unit-179",
+    "subset": "FD002",
+    "unit": 179,
+    "created_cycle": 117,
+    "updated_cycle": 156,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 26.4,
+    "rul_p50": 32.6,
+    "rul_p90": 40.3,
+    "anomaly_score": 1.197,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, P30",
+    "action": "Schedule repair",
+    "due_by_cycle": 169,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 117,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 140,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-181-0174",
+    "asset_id": "FD002-unit-181",
+    "subset": "FD002",
+    "unit": 181,
+    "created_cycle": 174,
+    "updated_cycle": 199,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 40.9,
+    "rul_p50": 61.0,
+    "rul_p90": 80.5,
+    "anomaly_score": 1.185,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, Ps30, T24",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 212,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 174,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-182-0102",
+    "asset_id": "FD002-unit-182",
+    "subset": "FD002",
+    "unit": 182,
+    "created_cycle": 102,
+    "updated_cycle": 134,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 13.6,
+    "rul_p50": 17.6,
+    "rul_p90": 21.7,
+    "anomaly_score": 1.331,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, phi, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 131,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 102,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 114,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 126,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-183-0143",
+    "asset_id": "FD002-unit-183",
+    "subset": "FD002",
+    "unit": 183,
+    "created_cycle": 143,
+    "updated_cycle": 150,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 51.5,
+    "rul_p50": 71.6,
+    "rul_p90": 91.1,
+    "anomaly_score": 1.121,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, BPR, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 171,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 143,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-185-0166",
+    "asset_id": "FD002-unit-185",
+    "subset": "FD002",
+    "unit": 185,
+    "created_cycle": 166,
+    "updated_cycle": 254,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 8.7,
+    "rul_p50": 12.7,
+    "rul_p90": 16.8,
+    "anomaly_score": 1.459,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 243,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 166,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 211,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 238,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-186-0096",
+    "asset_id": "FD002-unit-186",
+    "subset": "FD002",
+    "unit": 186,
+    "created_cycle": 96,
+    "updated_cycle": 166,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 1.8,
+    "rul_p50": 5.8,
+    "rul_p90": 9.9,
+    "anomaly_score": 1.373,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 147,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 96,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 110,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 115,
+        "event": "downgraded",
+        "from": "HIGH",
+        "to": "MEDIUM"
+      },
+      {
+        "cycle": 123,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 142,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-189-0142",
+    "asset_id": "FD002-unit-189",
+    "subset": "FD002",
+    "unit": 189,
+    "created_cycle": 142,
+    "updated_cycle": 178,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 28.9,
+    "rul_p50": 40.6,
+    "rul_p90": 51.4,
+    "anomaly_score": 1.288,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T30, P30, Ps30",
+    "action": "Schedule repair",
+    "due_by_cycle": 200,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 142,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 171,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-190-0102",
+    "asset_id": "FD002-unit-190",
+    "subset": "FD002",
+    "unit": 190,
+    "created_cycle": 102,
+    "updated_cycle": 158,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 7.7,
+    "rul_p50": 11.7,
+    "rul_p90": 15.7,
+    "anomaly_score": 1.319,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, Ps30, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 144,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 102,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 114,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 139,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-192-0087",
+    "asset_id": "FD002-unit-192",
+    "subset": "FD002",
+    "unit": 192,
+    "created_cycle": 87,
+    "updated_cycle": 161,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 12.5,
+    "rul_p50": 16.5,
+    "rul_p90": 20.6,
+    "anomaly_score": 1.33,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 150,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 87,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 116,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 145,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-193-0197",
+    "asset_id": "FD002-unit-193",
+    "subset": "FD002",
+    "unit": 193,
+    "created_cycle": 197,
+    "updated_cycle": 245,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 33.2,
+    "rul_p50": 39.4,
+    "rul_p90": 47.0,
+    "anomaly_score": 1.253,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, htBleed, BPR",
+    "action": "Schedule repair",
+    "due_by_cycle": 250,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 197,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 225,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-195-0215",
+    "asset_id": "FD002-unit-195",
+    "subset": "FD002",
+    "unit": 195,
+    "created_cycle": 215,
+    "updated_cycle": 262,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 51.0,
+    "rul_p50": 71.0,
+    "rul_p90": 90.6,
+    "anomaly_score": 1.276,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, Nf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 268,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 215,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-198-0100",
+    "asset_id": "FD002-unit-198",
+    "subset": "FD002",
+    "unit": 198,
+    "created_cycle": 100,
+    "updated_cycle": 120,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 34.4,
+    "rul_p50": 46.1,
+    "rul_p90": 56.8,
+    "anomaly_score": 1.096,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "P30, Ps30, BPR",
+    "action": "Schedule repair",
+    "due_by_cycle": 145,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 100,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 118,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-206-0141",
+    "asset_id": "FD002-unit-206",
+    "subset": "FD002",
+    "unit": 206,
+    "created_cycle": 141,
+    "updated_cycle": 162,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 44.1,
+    "rul_p50": 55.8,
+    "rul_p90": 66.6,
+    "anomaly_score": 1.275,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, BPR, W32",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 175,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 141,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-208-0097",
+    "asset_id": "FD002-unit-208",
+    "subset": "FD002",
+    "unit": 208,
+    "created_cycle": 97,
+    "updated_cycle": 166,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 4.9,
+    "rul_p50": 8.9,
+    "rul_p90": 13.0,
+    "anomaly_score": 1.478,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, Ps30, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 146,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 97,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 126,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 141,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-209-0086",
+    "asset_id": "FD002-unit-209",
+    "subset": "FD002",
+    "unit": 209,
+    "created_cycle": 86,
+    "updated_cycle": 131,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 19.6,
+    "rul_p50": 25.9,
+    "rul_p90": 33.5,
+    "anomaly_score": 1.19,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 132,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 86,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 103,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 127,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-210-0124",
+    "asset_id": "FD002-unit-210",
+    "subset": "FD002",
+    "unit": 210,
+    "created_cycle": 124,
+    "updated_cycle": 182,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 2.0,
+    "rul_p50": 6.0,
+    "rul_p90": 10.0,
+    "anomaly_score": 1.453,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 159,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 124,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 143,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 154,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-211-0099",
+    "asset_id": "FD002-unit-211",
+    "subset": "FD002",
+    "unit": 211,
+    "created_cycle": 99,
+    "updated_cycle": 155,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 1.0,
+    "rul_p50": 5.0,
+    "rul_p90": 9.0,
+    "anomaly_score": 1.362,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, Ps30, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 137,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 99,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 119,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 132,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-212-0182",
+    "asset_id": "FD002-unit-212",
+    "subset": "FD002",
+    "unit": 212,
+    "created_cycle": 182,
+    "updated_cycle": 187,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 44.4,
+    "rul_p50": 64.4,
+    "rul_p90": 84.0,
+    "anomaly_score": 0.993,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, htBleed, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 214,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 182,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-213-0157",
+    "asset_id": "FD002-unit-213",
+    "subset": "FD002",
+    "unit": 213,
+    "created_cycle": 157,
+    "updated_cycle": 159,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 77.6,
+    "rul_p50": 97.2,
+    "rul_p90": 112.0,
+    "anomaly_score": 1.027,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "NRf, htBleed, Nf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 205,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 157,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-216-0092",
+    "asset_id": "FD002-unit-216",
+    "subset": "FD002",
+    "unit": 216,
+    "created_cycle": 92,
+    "updated_cycle": 100,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 46.4,
+    "rul_p50": 58.1,
+    "rul_p90": 68.8,
+    "anomaly_score": 0.891,
+    "anomaly_persistent": 0,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 124,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 92,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-219-0138",
+    "asset_id": "FD002-unit-219",
+    "subset": "FD002",
+    "unit": 219,
+    "created_cycle": 138,
+    "updated_cycle": 161,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 52.0,
+    "rul_p50": 72.0,
+    "rul_p90": 91.6,
+    "anomaly_score": 1.212,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nf, NRf, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 181,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 138,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-222-0129",
+    "asset_id": "FD002-unit-222",
+    "subset": "FD002",
+    "unit": 222,
+    "created_cycle": 129,
+    "updated_cycle": 180,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 45.6,
+    "rul_p50": 57.3,
+    "rul_p90": 68.0,
+    "anomaly_score": 1.11,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "W32, T50, Ps30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 162,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 129,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-225-0106",
+    "asset_id": "FD002-unit-225",
+    "subset": "FD002",
+    "unit": 225,
+    "created_cycle": 106,
+    "updated_cycle": 166,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 5.1,
+    "rul_p50": 9.1,
+    "rul_p90": 13.2,
+    "anomaly_score": 1.319,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, T50, BPR",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 159,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 106,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 120,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 154,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-227-0109",
+    "asset_id": "FD002-unit-227",
+    "subset": "FD002",
+    "unit": 227,
+    "created_cycle": 109,
+    "updated_cycle": 180,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "PENDING_REVIEW",
+    "rul_p10": 5.7,
+    "rul_p50": 9.7,
+    "rul_p90": 13.7,
+    "anomaly_score": 1.336,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, Ps30, Nf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 159,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "G2 model unsure near danger",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 109,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 130,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 154,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-231-0122",
+    "asset_id": "FD002-unit-231",
+    "subset": "FD002",
+    "unit": 231,
+    "created_cycle": 122,
+    "updated_cycle": 187,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 3.5,
+    "rul_p50": 7.5,
+    "rul_p90": 11.6,
+    "anomaly_score": 1.469,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 162,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 122,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 133,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 157,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-232-0151",
+    "asset_id": "FD002-unit-232",
+    "subset": "FD002",
+    "unit": 232,
+    "created_cycle": 151,
+    "updated_cycle": 159,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 71.2,
+    "rul_p50": 90.8,
+    "rul_p90": 105.6,
+    "anomaly_score": 1.069,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, Nc, NRc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 209,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 151,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-236-0199",
+    "asset_id": "FD002-unit-236",
+    "subset": "FD002",
+    "unit": 236,
+    "created_cycle": 199,
+    "updated_cycle": 274,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 14.1,
+    "rul_p50": 18.2,
+    "rul_p90": 22.2,
+    "anomaly_score": 1.445,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, Ps30, T50",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 259,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 199,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 224,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 254,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-237-0201",
+    "asset_id": "FD002-unit-237",
+    "subset": "FD002",
+    "unit": 237,
+    "created_cycle": 201,
+    "updated_cycle": 235,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 38.4,
+    "rul_p50": 50.1,
+    "rul_p90": 60.8,
+    "anomaly_score": 1.124,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Ps30, BPR, T30",
+    "action": "Schedule repair",
+    "due_by_cycle": 247,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 201,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 221,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-242-0146",
+    "asset_id": "FD002-unit-242",
+    "subset": "FD002",
+    "unit": 242,
+    "created_cycle": 146,
+    "updated_cycle": 194,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 14.4,
+    "rul_p50": 18.4,
+    "rul_p90": 22.5,
+    "anomaly_score": 1.281,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T24, T50, P30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 187,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 146,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 164,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 182,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-245-0194",
+    "asset_id": "FD002-unit-245",
+    "subset": "FD002",
+    "unit": 245,
+    "created_cycle": 194,
+    "updated_cycle": 265,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 4.9,
+    "rul_p50": 8.9,
+    "rul_p90": 12.9,
+    "anomaly_score": 1.447,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 253,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 194,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 235,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 248,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-248-0139",
+    "asset_id": "FD002-unit-248",
+    "subset": "FD002",
+    "unit": 248,
+    "created_cycle": 139,
+    "updated_cycle": 162,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 40.3,
+    "rul_p50": 52.0,
+    "rul_p90": 62.8,
+    "anomaly_score": 1.222,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, Nf",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 176,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 139,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-250-0153",
+    "asset_id": "FD002-unit-250",
+    "subset": "FD002",
+    "unit": 250,
+    "created_cycle": 153,
+    "updated_cycle": 234,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 15.3,
+    "rul_p50": 21.5,
+    "rul_p90": 29.2,
+    "anomaly_score": 1.41,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "Nc, NRc, NRf",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 234,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 153,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      },
+      {
+        "cycle": 200,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 221,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      },
+      {
+        "cycle": 227,
+        "event": "downgraded",
+        "from": "CRITICAL",
+        "to": "HIGH"
+      },
+      {
+        "cycle": 229,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-252-0177",
+    "asset_id": "FD002-unit-252",
+    "subset": "FD002",
+    "unit": 252,
+    "created_cycle": 177,
+    "updated_cycle": 249,
+    "severity": "CRITICAL",
+    "priority": "P1",
+    "status": "OPEN",
+    "rul_p10": 2.9,
+    "rul_p50": 6.9,
+    "rul_p90": 10.9,
+    "anomaly_score": 1.413,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "BPR, T50, Ps30",
+    "action": "Ground the engine and inspect before the next operation",
+    "due_by_cycle": 233,
+    "rule_fired": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 177,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 211,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      },
+      {
+        "cycle": 228,
+        "event": "escalated",
+        "from": "HIGH",
+        "to": "CRITICAL",
+        "rule": "SEV-CRITICAL-2 (P50 <= 30 + persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-253-0105",
+    "asset_id": "FD002-unit-253",
+    "subset": "FD002",
+    "unit": 253,
+    "created_cycle": 105,
+    "updated_cycle": 139,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 27.1,
+    "rul_p50": 33.4,
+    "rul_p90": 41.0,
+    "anomaly_score": 1.241,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "htBleed, W31, Ps30",
+    "action": "Schedule repair",
+    "due_by_cycle": 153,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 105,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 125,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-254-0110",
+    "asset_id": "FD002-unit-254",
+    "subset": "FD002",
+    "unit": 254,
+    "created_cycle": 110,
+    "updated_cycle": 131,
+    "severity": "HIGH",
+    "priority": "P2",
+    "status": "OPEN",
+    "rul_p10": 32.6,
+    "rul_p50": 38.8,
+    "rul_p90": 46.5,
+    "anomaly_score": 1.196,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, P30, T24",
+    "action": "Schedule repair",
+    "due_by_cycle": 148,
+    "rule_fired": "SEV-HIGH-2 (P10 <= 40)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 110,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      },
+      {
+        "cycle": 122,
+        "event": "escalated",
+        "from": "MEDIUM",
+        "to": "HIGH",
+        "rule": "SEV-HIGH-2 (P10 <= 40)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-257-0174",
+    "asset_id": "FD002-unit-257",
+    "subset": "FD002",
+    "unit": 257,
+    "created_cycle": 174,
+    "updated_cycle": 199,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 46.3,
+    "rul_p50": 58.0,
+    "rul_p90": 68.7,
+    "anomaly_score": 1.239,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "T50, htBleed, T30",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 225,
+    "rule_fired": "SEV-MEDIUM-2 (persistent anomaly)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 174,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-2 (persistent anomaly)"
+      }
+    ],
+    "reviewer_note": null
+  },
+  {
+    "wo_id": "WO-FD002-unit-259-0106",
+    "asset_id": "FD002-unit-259",
+    "subset": "FD002",
+    "unit": 259,
+    "created_cycle": 106,
+    "updated_cycle": 123,
+    "severity": "MEDIUM",
+    "priority": "P3",
+    "status": "OPEN",
+    "rul_p10": 41.0,
+    "rul_p50": 61.1,
+    "rul_p90": 80.6,
+    "anomaly_score": 1.09,
+    "anomaly_persistent": 1,
+    "fault_hint": "HPC (only fault mode in subset)",
+    "top_sensors": "P30, NRc, Nc",
+    "action": "Inspect at the next planned maintenance slot",
+    "due_by_cycle": 135,
+    "rule_fired": "SEV-MEDIUM-1 (P50 <= 75)",
+    "guards": "",
+    "model_version": "healloop-FD002 v1",
+    "history": [
+      {
+        "cycle": 106,
+        "event": "created",
+        "severity": "MEDIUM",
+        "rule": "SEV-MEDIUM-1 (P50 <= 75)"
+      }
+    ],
+    "reviewer_note": null
+  }
+]

@@ -1,0 +1,32 @@
+# --- Environment and caches (rebuilt by `pip install -r requirements.txt`) ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Large run artefacts (rebuilt by `python -m healloop.pipeline --fresh --demo-retrain`) ---
+mlruns/
+mlartifacts/
+mlflow.db
+data/processed/
+data/incoming/
+outputs/*.parquet
+outputs/workorders.db
+*.log
+
+# --- Internal working notes (not for the jury) ---
+CLAUDE.md
+.claude/
+docs/video_script.md
+
+# --- Competition source documents (owned by the organisers, not ours to republish) ---
+docs/Case_Study_1_ACTG_Predictive_Maintenance.pdf
+docs/Teliport_S4_Submission_Template.pptx
+
+# --- Office / OS temp files ---
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

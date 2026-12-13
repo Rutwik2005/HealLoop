@@ -1,0 +1,31 @@
+[
+  {
+    "subset": "FD001",
+    "reason": "demo: new run-to-failure data arrived",
+    "time": "2026-12-07 17:18:33",
+    "new_files": [
+      "train_FD001_batch2.txt"
+    ],
+    "new_engines": 30,
+    "champion_version": 1,
+    "challenger_version": "2",
+    "decision": "PROMOTED",
+    "checks": [
+      "PASS RMSE 10.14 <= champion 11.16",
+      "PASS NASA score 170.9 <= 193.3",
+      "PASS coverage 0.81 in [0.7, 0.95]",
+      "PASS agent missed-failure rate 0.00 <= 0.00"
+    ],
+    "champion": {
+      "test_rmse": 11.161684418044846,
+      "test_nasa_score": 184.13516211691308,
+      "test_p10_p90_coverage": 0.81
+    },
+    "challenger": {
+      "test_rmse": 10.142393921235112,
+      "test_nasa_score": 170.89488313004526,
+      "test_p10_p90_coverage": 0.81
+    },
+    "seconds": 24.2
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "n_features": 17,
+  "n_drifted": 10,
+  "psi_alert": 0.2,
+  "retrain_triggered": true,
+  "features": [
+    {
+      "feature": "s17_mean10",
+      "psi": 0.3576,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0483,
+      "cur_mean": -0.4275
+    },
+    {
+      "feature": "s3_mean10",
+      "psi": 0.3517,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0473,
+      "cur_mean": -0.4048
+    },
+    {
+      "feature": "s11_mean10",
+      "psi": 0.3499,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0537,
+      "cur_mean": -0.4765
+    },
+    {
+      "feature": "s4_mean10",
+      "psi": 0.3316,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0508,
+      "cur_mean": -0.4615
+    },
+    {
+      "feature": "s15_mean10",
+      "psi": 0.2858,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0046,
+      "cur_mean": -0.0393
+    },
+    {
+      "feature": "s2_mean10",
+      "psi": 0.2674,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0398,
+      "cur_mean": -0.3743
+    },
+    {
+      "feature": "s13_mean10",
+      "psi": 0.2022,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0399,
+      "cur_mean": -0.321
+    },
+    {
+      "feature": "s9_mean10",
+      "psi": 0.2013,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0463,
+      "cur_mean": -0.3604
+    },
+    {
+      "feature": "s8_mean10",
+      "psi": 0.2011,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0405,
+      "cur_mean": -0.3208
+    },
+    {
+      "feature": "health_index",
+      "psi": 0.2005,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.1163,
+      "cur_mean": 0.0501
+    },
+    {
+      "feature": "s20_mean10",
+      "psi": 0.1983,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0004,
+      "cur_mean": 0.0316
+    },
+    {
+      "feature": "s14_mean10",
+      "psi": 0.1842,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0421,
+      "cur_mean": -0.3091
+    },
+    {
+      "feature": "s21_mean10",
+      "psi": 0.1841,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0009,
+      "cur_mean": 0.0356
+    },
+    {
+      "feature": "s6_mean10",
+      "psi": 0.1555,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0011,
+      "cur_mean": -0.2308
+    },
+    {
+      "feature": "s12_mean10",
+      "psi": 0.1424,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0278,
+      "cur_mean": -0.2098
+    },
+    {
+      "feature": "s7_mean10",
+      "psi": 0.1269,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.026,
+      "cur_mean": -0.1961
+    },
+    {
+      "feature": "s10_mean10",
+      "psi": 0.0916,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0069,
+      "cur_mean": -0.1835
+    }
+  ]
+}

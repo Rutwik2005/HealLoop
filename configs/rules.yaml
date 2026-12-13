@@ -1,0 +1,26 @@
+# Triage Agent rules. Every threshold lives here, not in code.
+# All RUL values are in cycles.
+
+guards:                     # checked first; any hit -> PENDING_REVIEW (human)
+  G1_data_quality: true     # dq_flag set on the input window
+  G2_max_p50_volatility: 12 # engine's own P50 std over its last 10 cycles above this ...
+  G2_near_danger_p10: 60    # ... while P10 is at or below this
+  G3_anomaly_but_rul_p50_above: 100   # persistent anomaly but RUL looks healthy
+  G3_low_rul_quiet_cycles: 10         # RUL P50 <= 30 but no anomaly for this many cycles
+  G4_unknown_regime: true   # operating settings far from every training regime
+  G5_fleet_critical_share: 0.20       # share of fleet newly CRITICAL in one cycle
+
+severity:                   # first match wins, top to bottom
+  CRITICAL: {p10_max: 15, p50_max_with_anomaly: 30, priority: P1, due_within: 5}
+  HIGH:     {p50_max: 30, p10_max: 40, priority: P2, buffer: 10, min_due: 5}
+  MEDIUM:   {p50_max: 75, anomaly: true, priority: P3, buffer: 20, min_due: 10}
+  LOW:      {priority: null}
+
+lifecycle:
+  downgrade_after_cycles: 5 # hysteresis: lower severity only after N consecutive cycles
+  webhook_url: null         # set to a URL to POST every new/updated order (CMMS stub)
+
+actions:
+  CRITICAL: "Ground the engine and inspect before the next operation"
+  HIGH: "Schedule repair"
+  MEDIUM: "Inspect at the next planned maintenance slot"

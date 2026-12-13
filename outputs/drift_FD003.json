@@ -1,0 +1,120 @@
+{
+  "n_features": 16,
+  "n_drifted": 12,
+  "psi_alert": 0.2,
+  "retrain_triggered": true,
+  "features": [
+    {
+      "feature": "s11_mean10",
+      "psi": 0.3739,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0556,
+      "cur_mean": -0.4428
+    },
+    {
+      "feature": "s4_mean10",
+      "psi": 0.3677,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0542,
+      "cur_mean": -0.4229
+    },
+    {
+      "feature": "s2_mean10",
+      "psi": 0.3573,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0464,
+      "cur_mean": -0.3845
+    },
+    {
+      "feature": "s17_mean10",
+      "psi": 0.3542,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0462,
+      "cur_mean": -0.4
+    },
+    {
+      "feature": "s15_mean10",
+      "psi": 0.3455,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0018,
+      "cur_mean": -0.0143
+    },
+    {
+      "feature": "s3_mean10",
+      "psi": 0.3316,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0517,
+      "cur_mean": -0.3845
+    },
+    {
+      "feature": "s21_mean10",
+      "psi": 0.3149,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0002,
+      "cur_mean": 0.0347
+    },
+    {
+      "feature": "s20_mean10",
+      "psi": 0.3025,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0027,
+      "cur_mean": 0.0298
+    },
+    {
+      "feature": "s9_mean10",
+      "psi": 0.2837,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0474,
+      "cur_mean": -0.4157
+    },
+    {
+      "feature": "s13_mean10",
+      "psi": 0.2528,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0286,
+      "cur_mean": -0.3311
+    },
+    {
+      "feature": "s8_mean10",
+      "psi": 0.2506,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0284,
+      "cur_mean": -0.3289
+    },
+    {
+      "feature": "s14_mean10",
+      "psi": 0.2453,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0418,
+      "cur_mean": -0.3775
+    },
+    {
+      "feature": "s12_mean10",
+      "psi": 0.1846,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0267,
+      "cur_mean": -0.1975
+    },
+    {
+      "feature": "health_index",
+      "psi": 0.1778,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.1254,
+      "cur_mean": 0.0627
+    },
+    {
+      "feature": "s10_mean10",
+      "psi": 0.0717,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0342,
+      "cur_mean": -0.2372
+    },
+    {
+      "feature": "s6_mean10",
+      "psi": 0.0575,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0018,
+      "cur_mean": -0.0879
+    }
+  ]
+}
